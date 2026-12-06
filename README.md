@@ -213,6 +213,10 @@ Other ways to find spectroscopy software:
   https://github.com/rmaia/pavo/stargazers/)
   : Perceptual Analysis, Visualization and Organization of Spectral Colour Data in R
 
+- [PUMA Analyzer](https://github.com/ameenalzubi0-bit/puma-analyzer-releases)
+  (software)
+  : free Windows program that estimates thin-film thickness and optical constants (n, k) from UV/VIS/NIR transmission spectra (Swanepoel envelope, global fitting, Tauc band gap)
+
 ## Spectral inference
 
 *and fitting*
